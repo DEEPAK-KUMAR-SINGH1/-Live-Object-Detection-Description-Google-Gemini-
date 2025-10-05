@@ -10,7 +10,7 @@ import google.generativeai as genai
 st.title("🤖 Live Object Detection & Description (Google Gemini)")
 
 # Set Google API key
-os.environ["GOOGLE_API_KEY"] = "AIzaSyAA1gnwM9_pUOqyULTCXvvboYNT0khXHB0"
+os.environ["GOOGLE_API_KEY"] = "AIzaSy**********nwM9_pUOqyUL*****boYNT0khXHB0"
 genai.configure(api_key=os.environ["GOOGLE_API_KEY"])
 
 st.text("Start your webcam and Google Gemini will describe objects/actions in real-time.")
@@ -90,3 +90,4 @@ if st.button("Start Live Camera"):
         cap.release()
         cv2.destroyAllWindows()
         status_placeholder.text(f"✅ Camera released. Responses saved in {json_file_path}")
+
